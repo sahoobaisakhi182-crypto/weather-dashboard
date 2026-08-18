@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <div class="menu">☰</div>
+
+        <ul>
+            <li>🏠</li>
+            <li>📊</li>
+            <li>🗺️</li>
+            <li>📅</li>
+            <li>⚙️</li>
+        </ul>
+    </aside>
+
+    <main class="content">
+
+        <div class="topbar">
+            <h1>Good Morning</h1>
+
+            <div class="search-box">
+                <input type="text" id="city"
+                       placeholder="Search your location">
+
+                <button onclick="getWeather()">
+                    Search
+                </button>
+            </div>
+        </div>
+
+        <div class="main-grid">
+
+            <div class="left-section">
+
+                <div class="weather-card">
+                    <div class="date-section">
+                        <h1 id="day">Sunday</h1>
+                        <p id="date">04 Aug, 2024</p>
+                    </div>
+                    <div class="weather-content">
+
+                        <img id="icon"
+                             src="https://openweathermap.org/img/wn/10d@4x.png">
+
+                        <div>
+                    <h2 id="cityName">Dhaka, Bangladesh</h2>
+
+                    <h1 id="temp">28°C</h1>
+
+
+                    <h3 id="description">
+                        Heavy Rain
+                    </h3>
+                </div>
+                    </div>
+                </div>
+
+                <div class="countries">
+
+                    <h2>Other Countries</h2>
+
+                    <div class="country-card">
+                        <div class="country-left">
+                            <img src="https://flagcdn.com/w80/au.png">
+                            <div>
+                                <h3>Canberra</h3>
+                                <p>Australia</p>
+                            </div>
+                        </div>
+
+                        <div class="country-right">
+                            <img src="https://openweathermap.org/img/wn/03d.png">
+                            <h2>32°C</h2>
+                        </div>
+                    </div>
+
+                    <div class="country-card">
+                        <div class="country-left">
+                            <img src="https://flagcdn.com/w80/jp.png">
+                            <div>
+                                <h3>Tokyo</h3>
+                                <p>Japan</p>
+                            </div>
+                        </div>
+
+                        <div class="country-right">
+                            <img src="https://openweathermap.org/img/wn/04d.png">
+                            <h2>30°C</h2>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="right-section">
+
+                <h2>Today's Highlight</h2>
+
+                <div class="highlights">
+
+                    <div class="box">
+                        <i class="fa-solid fa-wind icon"></i>
+                        <h3>Wind Status</h3>
+                        <p id="wind">0 km/h</p>
+                    </div>
+
+                    <div class="box">
+                        <i class="fa-solid fa-droplet icon"></i>
+                        <h3>Humidity</h3>
+                        <p id="humidity">0%</p>
+                    </div>
+
+                    <div class="box">
+                        <i class="fa-solid fa-eye icon"></i>
+                        <h3>Visibility</h3>
+                        <p id="visibility">0 km</p>
+                    </div>
+
+                    <div class="box">
+                        <i class="fa-solid fa-gauge icon"></i>
+                        <h3>Pressure</h3>
+                        <p id="pressure">0 hPa</p>
+                    </div>
+
+                    <div class="box">
+                        <i class="fa-solid fa-sun icon sunrise"></i>
+                        <h3>Sunrise</h3>
+                        <p id="sunrise">--</p>
+                    </div>
+
+                    <div class="box">
+                        <i class="fa-solid fa-cloud-sun icon sunset"></i>
+                        <h3>Sunset</h3>
+                        <p id="sunset">--</p>
+                    </div>
+
+                </div>
+
+                <h2 class="forecast-title">
+                    5 Day Forecast
+                </h2>
+
+                <div class="forecast">
+
+                    <div class="day">
+                        <h4 id="day0">Mon</h4>
+                        <p id="date0">05 Aug</p>
+                        <img id="icon0">
+                        <h2 id="max0">31°C</h2>
+                        <span id="min0">26°C</span>
+                    </div>
+
+                    <div class="day">
+                        <h4 id="day1">tue</h4>
+                        <p id="date1">06 Aug</p>
+                        <img id="icon1">
+                        <h2 id="max1">28°C</h2>
+                        <span id="min1">25°C</span>
+                    </div>
+
+                     <div class="day">
+                    <h4 id="day2">Wed</h4>
+                    <p id="date2">07 Aug</p>
+                    <img id="icon2">
+                    <h2 id="max2">29°C</h2>
+                    <span id="min2">24°C</span>
+                </div>
+                     <div class="day">
+                    <h4 id="day3">Thu</h4>
+                    <p id="date3">08 Aug</p>
+                    <img id="icon3">
+                    <h2 id="max3">32°C</h2>
+                    <span id="min3">26°C</span>
+                </div>
+                     <div class="day">
+                    <h4 id="day4">Fri</h4>
+                    <p id="date4">09 Aug</p>
+                    <img id="icon4">
+                    <h2 id="max4">30°C</h2>
+                    <span id="min4">25°C</span>
+                </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
